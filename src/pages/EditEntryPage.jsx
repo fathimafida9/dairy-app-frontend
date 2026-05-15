@@ -142,7 +142,6 @@ export default function EditEntryPage() {
     { key: 'modern', label: 'Outfit', family: 'var(--font-modern)' },
     { key: 'serif', label: 'Elegant Serif', family: 'var(--font-display)' },
     { key: 'handwriting', label: 'Personal Script', family: 'var(--font-handwriting)' },
-    { key: 'casual', label: 'Casual Script', family: 'var(--font-casual)' },
   ];
 
   const WALLPAPER_OPTIONS = [
@@ -177,9 +176,8 @@ export default function EditEntryPage() {
               className={`form-input ${form.wallpaper ? 'has-wallpaper' : ''}`}
               style={{ 
                 fontSize: 24, 
-                fontFamily: form.font === 'handwriting' ? 'var(--font-handwriting)' : 
-                            form.font === 'casual' ? 'var(--font-casual)' : 'var(--font-display)',
-                fontStyle: (form.font === 'handwriting' || form.font === 'casual') ? 'normal' : 'italic',
+                fontFamily: form.font === 'handwriting' ? 'var(--font-handwriting)' : 'var(--font-display)',
+                fontStyle: form.font === 'handwriting' ? 'normal' : 'italic',
                 background: form.wallpaper ? WALLPAPER_OPTIONS.find(w => w.key === form.wallpaper).color : 'inherit'
               }}
               value={form.title}

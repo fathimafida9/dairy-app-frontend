@@ -80,6 +80,7 @@ export default function EntryDetailPage() {
 
   const FONT_FAMILIES = {
     sans: 'var(--font-body)',
+    modern: 'var(--font-modern)',
     serif: 'var(--font-display)',
     handwriting: 'var(--font-handwriting)',
   };
